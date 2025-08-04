@@ -1,0 +1,80 @@
+# --- Standard Git ignores ---
+.DS_Store
+.vscode/
+.idea/
+.vs/                  # This is crucial for Visual Studio and VS Code
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.sln                  # Only ignore if you regenerate it frequently, else remove this
+*.bak
+*.log
+*.tlog
+*.ipch
+*.obj
+*.pdb                  # Debug symbols - large, will be handled by LFS if tracked.
+*.exe
+*.dll
+*.lib
+*.exp
+*.aps
+*.ncb
+*.res
+*.ilk
+*.sbr
+*.pch
+*.pki
+*.recipe
+*.vst
+*.target
+*.natvis
+*.uvproj
+*.kpf
+*.kfd
+*.pvs
+*.cache
+*.code-workspace
+*.vc.filters
+*.pdb
+
+# --- Unreal Engine specific ignores ---
+# Binaries, Builds, Intermediate, Saved, DerivedDataCache are all generated files.
+Binaries/              # Crucial: Large compiled binaries
+Build/                 # Generated build scripts/data
+DerivedDataCache/      # Huge cache of cooked content, critical to ignore
+Intermediate/          # Huge temporary build files and object files, critical to ignore
+Saved/                 # Auto-saves, configs, logs, crash reports, critical to ignore
+
+# Logs (redundant with Saved/, but good to explicitly list)
+*.log
+
+# Unreal Engine project files that can be regenerated
+*.xcodeproj           # macOS Xcode projects
+*.xcworkspace          # macOS Xcode workspaces
+*.uproject.bak         # Backup of .uproject file
+
+# Source control ignore for external editor tools (e.g., Rider)
+.Rider/
+
+# Cooked content (generated when packaging the game)
+CookedContent/
+
+# DDC files (may appear outside of DerivedDataCache - defensive)
+*.ddc
+
+# Plugin binaries and intermediates (if you are versioning plugins)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Optional: If you want to ignore Visual Studio solution and project files
+# if you always regenerate them with GenerateProjectFiles.bat
+# Comment these out if you prefer to commit your .sln and .vcxproj files
+# *.sln
+# *.vcxproj
+# *.vcxproj.filters
+
+# Mac artifacts (redundant with .DS_Store above, but good to be explicit)
+*.DS_Store
